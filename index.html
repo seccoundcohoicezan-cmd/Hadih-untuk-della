@@ -332,14 +332,17 @@
   .wish-bubble{
     position:absolute;
     bottom:-160px;
-    width:min(58vw,210px);
+    width:min(70vw,230px);
+    max-width:calc(100% - 24px);
     background:rgba(255,255,255,.16);
     backdrop-filter:blur(2px);
     border:1px solid rgba(255,255,255,.38);
     border-radius:18px;
-    padding:14px 14px;
+    padding:14px 16px;
     color:#fff;
     cursor:pointer;
+    box-sizing:border-box;
+    overflow:hidden;
     animation-name: floatUp;
     animation-timing-function: linear;
     animation-iteration-count: infinite;
@@ -350,6 +353,8 @@
     font-size:16px;
     color:var(--banana);
     margin-bottom:5px;
+    overflow-wrap:break-word;
+    word-break:break-word;
   }
   .wish-bubble .wb-text{
     font-size:14.5px;
@@ -358,6 +363,9 @@
     -webkit-line-clamp:4;
     -webkit-box-orient:vertical;
     overflow:hidden;
+    overflow-wrap:break-word;
+    word-break:break-word;
+    hyphens:auto;
   }
   @keyframes floatUp{
     0%{transform:translateY(0) translateX(0);}
@@ -395,6 +403,8 @@
     line-height:1.55;
     color:var(--plum);
     margin-bottom:18px;
+    overflow-wrap:break-word;
+    word-break:break-word;
   }
 
   @media (prefers-reduced-motion: reduce){
